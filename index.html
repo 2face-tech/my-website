@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Patrick Thuku - Frontend Developer & Content Writer. Explore my portfolio and hire me for professional web development and content writing services.">
+    <title>Patrick Thuku | Freelancer</title>
+    <link rel="icon" href="https://img.icons8.com/color/48/000000/code.png" type="image/png">
+    <style>
+        /* ===== Global Styles ===== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+.header {
+  display: flex;
+  align-items: center;       /* Vertically center text and photo */
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #f5f5f5;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.header-text p {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.profile-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;        /* Makes the photo circular */
+  object-fit: cover;
+  margin-left: 20px;
+}
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #4e54c8, #8f94fb);
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ===== Container ===== */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        /* ===== Header ===== */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #f0f0f0;
+        }
+
+        /* ===== Section Styling ===== */
+        section {
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #4e54c8;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* ===== Portfolio Grid ===== */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .portfolio-item {
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .portfolio-item a {
+            color: #4e54c8;
+            font-weight: bold;
+        }
+
+        /* ===== Contact Info ===== */
+        .contact-info {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .contact-info a {
+            color: #4e54c8;
+            font-weight: bold;
+        }
+
+        /* ===== Buttons ===== */
+        button, .button {
+            background-color: #4e54c8;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover, .button:hover {
+            background-color: #3b3fc1;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    .header {
+  display: flex;               /* Align items horizontally */
+  align-items: center;         /* Vertically center the text and photo */
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #f5f5f5;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.header-text p {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;          /* Circular image */
+  object-fit: cover;
+  margin-left: 20px;           /* Space between text and photo */
+}
+/* Header styling */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #f5f5f5;
+}
+
+.header-text h1 { margin: 0; font-size: 2rem; }
+.header-text p { margin: 0; font-size: 1rem; color: #555; }
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer; /* Show clickable cursor */
+  margin-left: 20px;
+}
+
+/* Modal styling */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8); /* Dark overlay */
+}
+
+.modal-content {
+  display: block;
+  margin: 5% auto;
+  max-width: 80%;
+  border-radius: 10px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Patrick Thuku</h1>
+            <p>Frontend Developer & Freelancer</p>
+            <img src="0809221657.jpg.jpg" alt="patrick thuku" class="profile-photo" id="profile-pic">
+        </header>
+        <div id="modal" class="modal">
+            <span class="close">$times;</span>
+            <img class="modal-content" id="modalling">
+
+        </div>
+
+        <!-- About Section -->
+        <section>
+            <h2>About Me</h2>
+            <p>Hello! I'm Patrick Thuku, a passionate frontend developer and a content writer. I create modern, responsive websites and write motivational content that engages readers. I aim to deliver high-quality work with attention to detail and creativity.</p>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section>
+            <h2>Portfolio</h2>
+            <div class="portfolio-grid">
+                <!-- Example Portfolio Items -->
+                <div class="portfolio-item">
+                    <a href="https://drive.google.com/file/d/1oPpVoO3EBCFA4G-RgUs_AL_NquhWF-EL/view?usp=sharing" target="_blank">Project 1</a>
+                </div>
+                <div class="portfolio-item">
+                    <a href="https://2face-tech.github.io/jullek-maskani-official/" target="_blank">Project 2</a>
+                </div>
+                <div class="portfolio-item">
+                    <a href="https://drive.google.com/file/d/1lhLMWqje1b3Rz6JSuQgLyPcVS5-eHgA5/view?usp=sharing" target="_blank">Project 3</a>
+                </div>
+                <div class="portfolio-item">
+                    <a href="https://drive.google.com/file/d/1XPTPtdTl1idu-J_hQFPBjkbcK84gAPE7/view?usp=sharing" target="_blank">Project 4</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section>
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:thukupatrick224@gmail.com">thukupatrick224@gmail.com</a></p>
+                <p>Phone: <a href="tel:+254725725331">0725725331</a></p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Patrick Thuku | Designed by Patrick Thuku</p>
+    </footer>
+</body>
+</html>
